@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#accueil">MonPortfolio</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#accueil" class="nav-link">Accueil</a>
+                <a href="#apropos" class="nav-link">À propos</a>
+                <a href="#competences" class="nav-link">Compétences</a>
+                <a href="#projets" class="nav-link">Projets</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="accueil">
+        <div class="accueil-container">
+            <div class="accueil-content">
+                <h1>Hello, je suis <span class="highlight">elie ndako</span></h1>
+                <h2>Développeur Web & Designer</h2>
+                <p>Je crée des expériences numériques innovantes et fonctionnelles</p>
+                <div class="accueil-btns">
+                    <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+                    <a href="#contact" class="btn btn-secondary">Me contacter</a>
+                </div>
+            </div>
+            <div class="accueil-image">
+                <div class="image-placeholder">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="apropos">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="apropos-content">
+                <div class="apropos-text">
+                    <p>Je suis un développeur web passionné avec plus de 3 ans d'expérience dans la création de sites web et d'applications. J'aime transformer des idées complexes en solutions numériques élégantes et fonctionnelles.</p>
+                    <p>Mon objectif est de créer des expériences utilisateur exceptionnelles tout en respectant les meilleures pratiques de développement.</p>
+                    <div class="apropos-info">
+                        <div class="info-item">
+                            <span class="info-label">Nom:</span>
+                            <span class="info-value">ELIE NDAKO</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">alexandre@example.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Téléphone:</span>
+                            <span class="info-value">+243974472432</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Localisation:</span>
+                            <span class="info-value">Paris, France</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="apropos-stats">
+                    <div class="stat">
+                        <h3>25+</h3>
+                        <p>Projets réalisés</p>
+                    </div>
+                    <div class="stat">
+                        <h3>3+</h3>
+                        <p>Années d'expérience</p>
+                    </div>
+                    <div class="stat">
+                        <h3>15+</h3>
+                        <p>Clients satisfaits</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="competences">
+        <div class="container">
+            <h2 class="section-title">Mes compétences</h2>
+            <div class="competences-grid">
+                <div class="competence-card">
+                    <div class="competence-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Développement Frontend</h3>
+                    <p>HTML5, CSS3, JavaScript, React, Vue.js</p>
+                </div>
+                <div class="competence-card">
+                    <div class="competence-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Développement Backend</h3>
+                    <p>Node.js, PHP, Python, Bases de données</p>
+                </div>
+                <div class="competence-card">
+                    <div class="competence-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Design UI/UX</h3>
+                    <p>Figma, Adobe XD, Prototypage, Design responsive</p>
+                </div>
+                <div class="competence-card">
+                    <div class="competence-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Développement Mobile</h3>
+                    <p>React Native, Applications hybrides</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="projets">
+        <div class="container">
+            <h2 class="section-title">Mes projets</h2>
+            <div class="projets-grid">
+                <div class="projet-card">
+                    <div class="projet-image">
+                        <div class="image-placeholder projet-img-1"></div>
+                    </div>
+                    <div class="projet-content">
+                        <h3>Site E-commerce</h3>
+                        <p>Plateforme de vente en ligne avec système de paiement sécurisé et gestion des stocks.</p>
+                        <div class="projet-technologies">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                        <div class="projet-links">
+                            <a href="#" class="projet-link">Voir le projet <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="projet-card">
+                    <div class="projet-image">
+                        <div class="image-placeholder projet-img-2"></div>
+                    </div>
+                    <div class="projet-content">
+                        <h3>Application Météo</h3>
+                        <p>Application météo avec prévisions sur 7 jours et géolocalisation automatique.</p>
+                        <div class="projet-technologies">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">API</span>
+                            <span class="tech-tag">CSS3</span>
+                        </div>
+                        <div class="projet-links">
+                            <a href="#" class="projet-link">Voir le projet <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="projet-card">
+                    <div class="projet-image">
+                        <div class="image-placeholder projet-img-3"></div>
+                    </div>
+                    <div class="projet-content">
+                        <h3>Portfolio Artistique</h3>
+                        <p>Site portfolio pour un artiste avec galerie interactive et système de blog.</p>
+                        <div class="projet-technologies">
+                            <span class="tech-tag">WordPress</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="projet-links">
+                            <a href="#" class="projet-link">Voir le projet <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-moi</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Travaillons ensemble</h3>
+                    <p>N'hésitez pas à me contacter pour discuter de votre projet ou pour toute question.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>eiliendako2@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+243974472432</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Localisation</h4>
+                                <p>Paris, France</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Sujet" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Votre message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 MonPortfolio. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
